@@ -10,7 +10,7 @@ The repository contains:
 
 > **Paper.** Alfadli, M. K., & Natasia, N. *Composite multi-well zonation for laterally consistent simulation layering: dynamic validation and the decisive role of the permeability-averaging rule.* [Journal / preprint, year, DOI — to be completed]
 >
-> **Previous work (single-well algorithm).** Natasia, N., & Alfadli, M. K. (2025). *Optimizing Well-Based Layering in Static Reservoir Models via Dynamic Windowing for Heterogeneity Preservation. https://jrisetgeotam.brin.go.id/index.php/jrisgeotam/announcement/view/9. Accepted (Unpublish)
+> **Previous work (single-well algorithm).** Natasia, N., & Alfadli, M. K. (2025). *Optimizing Well-Based Layering in Static Reservoir Models via Dynamic Windowing for Heterogeneity Preservation*. https://jrisetgeotam.brin.go.id/index.php/jrisgeotam/announcement/view/9. Accepted (Unpublish)
 
 ---
 
