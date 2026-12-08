@@ -12,10 +12,6 @@ The repository contains:
 >
 > **Previous work (single-well algorithm).** Natasia, N., & Alfadli, M. K. (2025). *Optimizing Well-Based Layering in Static Reservoir Models via Dynamic Windowing for Heterogeneity Preservation. https://jrisetgeotam.brin.go.id/index.php/jrisgeotam/announcement/view/9. Accepted (Unpublish)
 
-![Independent versus composite zonation]({{artifact:art_a17d745e-b210-4b2b-ba53-503694452d20}})
-
-*Independent zonation of four wells (grey) places boundaries inconsistently (mean pairwise agreement 34%). The composite method (blue) yields one shared 33-zone framework.*
-
 ---
 
 ## Contents
